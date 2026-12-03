@@ -3,4 +3,4 @@ name = "SigmaOS-setup"
 tier = 4
 description = "Post-install setup (omamac-style)"
 contracts = ['system-setup-wizard', 'dotfiles-bootstrapper', 'hardware-probe-assistant']
-upstream_inspirations = ['https://github.com/omacom/omamac']
+upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/omamac']
