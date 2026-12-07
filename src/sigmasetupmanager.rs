@@ -4,7 +4,7 @@
 
 extern crate alloc;
 
-use alloc::string::{String, ToString};
+use alloc::string::String;
 use alloc::vec::Vec;
 
 /// Setup step status
@@ -128,14 +128,13 @@ mod tests {
     #[test]
     fn test_start_step() {
         let mut manager = SigmaSetupManager::new();
-        let mut steps = Vec::new();
-        steps.push(SetupStep {
+        let steps = vec![SetupStep {
             id: "step1".to_string(),
             name: "Step 1".to_string(),
             description: "First step".to_string(),
             status: SetupStepStatus::Pending,
             required: true,
-        });
+        }];
         let wizard = SetupWizard {
             id: "initial-setup".to_string(),
             name: "Initial Setup".to_string(),
@@ -154,14 +153,13 @@ mod tests {
     #[test]
     fn test_complete_step() {
         let mut manager = SigmaSetupManager::new();
-        let mut steps = Vec::new();
-        steps.push(SetupStep {
+        let steps = vec![SetupStep {
             id: "step1".to_string(),
             name: "Step 1".to_string(),
             description: "First step".to_string(),
             status: SetupStepStatus::Pending,
             required: true,
-        });
+        }];
         let wizard = SetupWizard {
             id: "initial-setup".to_string(),
             name: "Initial Setup".to_string(),
@@ -183,21 +181,22 @@ mod tests {
     #[test]
     fn test_pending_steps() {
         let mut manager = SigmaSetupManager::new();
-        let mut steps = Vec::new();
-        steps.push(SetupStep {
-            id: "step1".to_string(),
-            name: "Step 1".to_string(),
-            description: "First step".to_string(),
-            status: SetupStepStatus::Completed,
-            required: true,
-        });
-        steps.push(SetupStep {
-            id: "step2".to_string(),
-            name: "Step 2".to_string(),
-            description: "Second step".to_string(),
-            status: SetupStepStatus::Pending,
-            required: true,
-        });
+        let steps = vec![
+            SetupStep {
+                id: "step1".to_string(),
+                name: "Step 1".to_string(),
+                description: "First step".to_string(),
+                status: SetupStepStatus::Completed,
+                required: true,
+            },
+            SetupStep {
+                id: "step2".to_string(),
+                name: "Step 2".to_string(),
+                description: "Second step".to_string(),
+                status: SetupStepStatus::Pending,
+                required: true,
+            },
+        ];
         let wizard = SetupWizard {
             id: "initial-setup".to_string(),
             name: "Initial Setup".to_string(),
