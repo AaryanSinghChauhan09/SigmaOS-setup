@@ -1,7 +1,14 @@
 pub mod sigmasetupmanager;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
-pub enum SetupStep { #[default] Welcome, Network, UserAccount, Themes, Completed }
+pub enum SetupStep {
+    #[default]
+    Welcome,
+    Network,
+    UserAccount,
+    Themes,
+    Completed,
+}
 
 #[derive(Debug, Default)]
 pub struct SetupAssistant {
