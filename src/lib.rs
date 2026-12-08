@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 pub mod sigmasetupmanager;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
