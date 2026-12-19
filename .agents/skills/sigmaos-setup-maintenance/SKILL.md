@@ -1,6 +1,6 @@
 ---
 name: sigmaos-setup-maintenance
-description: Maintain SigmaOS-setup (system): Post-install setup (omamac-style)
+description: "Maintain SigmaOS-setup (system): Post-install setup (omamac-style)"
 ---
 
 # SigmaOS-setup Maintenance & Parity Skill
