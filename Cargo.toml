@@ -3,6 +3,6 @@ name = "sigmaos_setup"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS setup component"
+description = "Post-install setup (omamac-style)"
 
 [dependencies]
