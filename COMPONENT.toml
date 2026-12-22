@@ -5,5 +5,9 @@ description = "Post-install setup (omamac-style)"
 contracts = ['system-setup-wizard', 'dotfiles-bootstrapper', 'hardware-probe-assistant']
 upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/omamac']
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-system"]
+
 [maturity]
 status = "implemented"
