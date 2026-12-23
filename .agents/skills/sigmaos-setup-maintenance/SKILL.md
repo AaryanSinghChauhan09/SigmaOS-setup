@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-setup` code, tests, manifests, or doc
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 4 |
 | **Provides** | None declared |
-| **Depends on** | None declared |
+| **Depends on** | "SigmaOS-system" |
 
 ## 2. Current Status
 
