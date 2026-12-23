@@ -2,6 +2,7 @@
 name = "SigmaOS-setup"
 tier = 4
 description = "Post-install setup (omamac-style)"
+language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['system-setup-wizard', 'dotfiles-bootstrapper', 'hardware-probe-assistant']
 upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/omamac']
@@ -12,3 +13,4 @@ depends_on = ["SigmaOS-system"]
 
 [maturity]
 status = "Implemented"
+test_evidence = "component-ci workflow runs fmt/clippy/build/test"
