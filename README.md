@@ -1,9 +1,9 @@
 # SigmaOS-setup
 
 - **Description:** Post-install setup (omamac-style)
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~253 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Depends on:** `SigmaOS-system`
 
 ## Quick start
